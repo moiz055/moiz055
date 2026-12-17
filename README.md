@@ -15,6 +15,7 @@ I build web and mobile applications end to end — from React, Next.js and Flutt
 
 | Project | What it does | Tech | Links |
 | --- | --- | --- | --- |
+| **DocuMind** | Local-first AI document assistant: ask questions across your documents with in-browser embeddings, retrieval and cited answers | Next.js, TypeScript, transformers.js, Gemini | [Code](https://github.com/moiz055/documind) |
 | **Wristly** | Editorial watch-store demo with a browser-based 3D virtual try-on beta | Next.js, TypeScript, Three.js, MediaPipe | [Live demo](https://wristly-tau.vercel.app) |
 | **Food Finder Pakistan** | Restaurant directory with branch details, verification notes and an optional AI chat assistant | React, Vite, OpenRouter | [Live demo](https://food-finder-psi-ten.vercel.app) |
 | **Oak Value** | Responsive company website for a construction estimating business | React, Vite, Tailwind CSS | [Live demo](https://oak-value-estemation.vercel.app) · [Code](https://github.com/moiz055/oak-value-estemation) |
@@ -29,7 +30,7 @@ I build web and mobile applications end to end — from React, Next.js and Flutt
 **Web:** JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, HTML, CSS  
 **Mobile:** Flutter, Dart, React Native, Expo  
 **Backend & data:** Python, Flask, PHP, MySQL, Firebase (Auth, Firestore, Cloud Functions)  
-**AI & interactive:** Gemini API, OpenRouter, MediaPipe, Three.js  
+**AI & interactive:** Gemini API, OpenRouter, transformers.js (in-browser ML), MediaPipe, Three.js  
 **Practice:** responsive UI, accessibility basics, QA and manual testing
 
 ---
